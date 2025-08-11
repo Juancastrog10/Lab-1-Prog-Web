@@ -1,0 +1,26 @@
+/* Faja a ancho completo */
+.st-wrap {
+  width: 100%;
+  background: #121214; /* oscuro Fortnite-like */
+}
+
+/* Cuando no quieras full bleed puedes quitar el fondo con la prop */
+.st-wrap:not(.st-full) {
+  background: transparent;
+}
+
+/* Contenedor interno alineado a la izquierda */
+.st-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: left; /* forzar alineación a la izquierda */
+}
+
+/* Estilo del título */
+.subt-title {
+  margin-left: -220px;
+  color: #adadad;
+  font-weight: 800;
+  letter-spacing: 0.5px; /* un poco más de separación */
+  font-size: clamp(10px, 3vw, 18px); /* más grande como en referencia */
+}

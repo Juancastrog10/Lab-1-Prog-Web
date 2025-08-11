@@ -1,0 +1,80 @@
+.mini-row {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(260px, 1fr));
+  gap: 16px;
+  padding: 0px 30px 30px; /* Arriba menos espacio */
+  background: #121214;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+
+.mini-card {
+  background: #1a1a1d;
+  /* border: 1px solid #2a2a2e;  <-- eliminado */
+  border-radius: 14px;
+  overflow: hidden;
+  color: #fff;
+  position: relative;
+  transition: transform .12s ease, box-shadow .2s ease;
+}
+.mini-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,.35);
+}
+
+.mini-card__thumb {
+  aspect-ratio: 16 / 9;
+  background-size: cover;
+  background-position: center;
+}
+
+.mini-card__info {
+  position: relative;
+  background: #101013;
+  padding: 10px 12px 14px;
+}
+
+.mini-card__title {
+  margin: 0 0 6px 0;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mini-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #c9c9d1;
+  font-size: 14px;
+}
+.mini-card__icon {
+  width: 18px;
+  height: 18px;
+  opacity: .9;
+}
+.mini-card__count { font-weight: 600; }
+
+.mini-card__badge {
+  position: absolute;
+  right: 10px;
+  bottom: 12px;
+  background: #2a2a2e;
+  color: #eaeaf0;
+  border-radius: 8px;
+  padding: 4px 8px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+@media (max-width: 1200px) {
+  .mini-row {
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(260px, 1fr); /* también más ancho en responsive */
+    grid-template-columns: unset;
+  }
+}

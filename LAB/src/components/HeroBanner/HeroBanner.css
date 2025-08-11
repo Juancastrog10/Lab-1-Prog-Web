@@ -1,0 +1,52 @@
+.hero-banner {
+  position: relative;
+  width: 100vw; /* 100% del ancho de la ventana */
+  height: 800px;
+  background-image: url('https://cdn2.unrealengine.com/fneco-37-00-inflation-shop-webcarousel-1920x1080-1920x1080-ce48bfca2777.jpg?resize=1&w=1920');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* evita scroll horizontal */
+}
+
+.hero-overlay {
+  background: linear-gradient(to right, rgba(0, 28, 73, 0.95) 25%, rgba(0, 0, 0, 0) 65%);
+  padding: 100px;
+  max-width: 650px; /* un poco más ancho que el 50% */
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-logo {
+  max-width: 400px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.hero-text {
+  font-size: 20px;
+  color: white;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hero-button {
+  background-color: #ffeb00;
+  border: none;
+  padding: 15px 25px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  color: black;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.hero-button:hover {
+  background-color: #e5d400;
+}

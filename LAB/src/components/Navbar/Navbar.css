@@ -1,0 +1,137 @@
+.fn-navbar {
+  position: fixed; /* La fija arriba */
+  top: 0;
+  left: 0;
+  width: 100%; /* Ocupa todo el ancho */
+  z-index: 1000; /* Siempre encima del contenido */
+  background-color: #18181c;
+  padding: 0 16px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+}
+
+.fn-navbar-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Izquierda: logos + links */
+.fn-navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.fn-epic-logo {
+  background: #fff;
+  color: #000;
+  font-weight: bold;
+  padding: 4px 6px;
+  text-decoration: none;
+  font-size: 12px;
+  border-radius: 2px;
+}
+
+.fn-divider {
+  width: 1px;
+  height: 20px;
+  background: #555;
+}
+
+.fn-fortnite-logo {
+  color: #fff;
+  font-weight: bold;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+.fn-nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin-left: 20px;
+}
+
+.fn-nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.fn-nav-links li a:hover {
+  color: #ccc;
+}
+
+/* Barra de búsqueda */
+.fn-search-container {
+  flex: 1;
+  max-width: 500px;
+  margin: 0 20px;
+}
+
+.fn-search-container input {
+  width: 100%;
+  padding: 8px 12px;
+  background: #2a2a2e;
+  border: none;
+  border-radius: 20px;
+  color: #fff;
+  font-size: 14px;
+}
+
+.fn-search-container input::placeholder {
+  color: #aaa;
+}
+
+/* Acciones derecha */
+.fn-navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.fn-icon-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.fn-btn-dark {
+  background: #2a2a2e;
+  border: none;
+  padding: 8px 16px;
+  color: #fff;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.fn-btn-dark:hover {
+  background: #3a3a3f;
+}
+
+.fn-btn-yellow {
+  background: #ffe900;
+  border: none;
+  padding: 8px 16px;
+  color: #000;
+  font-weight: bold;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.fn-btn-yellow:hover {
+  background: #f5da00;
+}
+.fn-fortnite-logo img {
+  height: 22px;
+  display: block;
+}

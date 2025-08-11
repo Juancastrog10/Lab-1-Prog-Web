@@ -1,0 +1,80 @@
+/* Fila: 4 columnas, una sola fila; con scroll horizontal si no caben */
+.news-row{
+  display: grid;
+  grid-template-columns: repeat(4, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 16px 24px;
+  background: #121214;     /* coherente con tus secciones */
+  overflow-x: auto;        /* carrusel horizontal en pantallas pequeñas */
+  scrollbar-width: thin;   /* Firefox */
+}
+
+/* Card principal */
+.news-card{
+  background: #1a1a1d;
+  border-radius: 18px;
+  overflow: hidden;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,.35);
+  transition: transform .12s ease, box-shadow .2s ease;
+}
+.news-card:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(0,0,0,.45);
+}
+
+/* Imagen superior (16:9) */
+.news-thumb{
+  position: relative;
+  overflow: hidden;
+}
+.news-thumb img{
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+/* Panel gris con contenido */
+.news-info{
+  background: #202024;   /* gris oscuro */
+  padding: 16px;
+}
+
+/* Fecha */
+.news-date{
+  margin: 0 0 8px 0;
+  color: #b8b8bf;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+
+/* Título */
+.news-title{
+  margin: 0 0 14px 0;
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 1.25;
+}
+
+/* Tag del juego (otro gris) */
+.news-tag{
+  display: inline-block;
+  background: #2a2a2e;
+  color: #e7e7ea;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+/* Responsive: “carrusel” horizontal en < 1200px */
+@media (max-width: 1200px){
+  .news-row{
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(280px, 1fr);
+    grid-template-columns: unset;
+  }
+}

@@ -1,0 +1,54 @@
+/* Full-bleed: ocupa TODO el ancho aunque el padre tenga max-width */
+.bp-banner{
+  position: relative;
+  width: 100vw;
+  left: 50%;
+  margin-left: -57vw;
+  min-height: clamp(220px, 34vw, 420px);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* espacio vertical suave para que respire el contenido */
+  padding: clamp(24px, 5vw, 56px) 16px;
+}
+
+.bp-content{
+  text-align: left; /* ahora alinea todo el contenido a la izquierda */
+  display: flex;
+  flex-direction: column;
+  gap: clamp(12px, 2.5vw, 18px);
+}
+
+/* Título grande, pesado y en mayúsculas */
+.bp-title{
+  margin: 0;
+  font-weight: 900;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+  font-size: clamp(28px, 7vw, 72px);
+  color: #000;                 /* se ve negro en el diseño de referencia */
+  text-shadow: 0 2px 0 rgba(255,255,255,.15);
+}
+
+/* Botón amarillo tipo Fortnite */
+.bp-btn{
+  align-self: center;
+  display: inline-block;
+  background: #ffe900;
+  color: #000;
+  font-weight: 900;
+  text-decoration: none;
+  text-transform: uppercase;
+  border-radius: 12px;
+  padding: clamp(10px, 1.8vw, 14px) clamp(18px, 3vw, 28px);
+  border: 4px solid #000;
+  transition: transform .06s ease, background .15s ease, box-shadow .15s ease;
+}
+.bp-btn:hover{
+  background: #f5da00;
+  box-shadow: 0 6px 0 #000, 0 14px 34px rgba(0,0,0,.45);
+}
+.bp-btn:active{ transform: translateY(2px); }

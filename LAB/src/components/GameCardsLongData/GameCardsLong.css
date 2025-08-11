@@ -1,0 +1,42 @@
+/* Fila: 4 columnas, una sola fila; con scroll horizontal si no caben */
+.gcl-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 16px 24px;
+  background: #121214;     /* mismo fondo que tus secciones */
+  overflow-x: auto;        /* permite scroll en móvil */
+  scrollbar-width: thin;   /* Firefox: scrollbar delgada */
+}
+
+/* Card */
+.gcl-card {
+  border-radius: 18px;
+  overflow: hidden;
+  background: #0f0f12;
+  box-shadow: 0 2px 8px rgba(0,0,0,.35);
+  transition: transform .12s ease, box-shadow .2s ease;
+}
+.gcl-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(0,0,0,.45);
+}
+
+/* Imagen dentro de la card (proporción panorámica) */
+.gcl-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 16 / 5; /* más apaisado como tu referencia */
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+/* Responsive: en < 1200px se comporta como carrusel horizontal */
+@media (max-width: 1200px) {
+  .gcl-row {
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(280px, 1fr);
+    grid-template-columns: unset;
+  }
+}
